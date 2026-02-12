@@ -1,68 +1,46 @@
 
 
-.buttons{
+
+/* about section start */
+#about-section{
 display: flex;
+width: 100%;
+height: 500px;
+background-color: #009ce0;
+align-items: flex-start;
 }
-.buttons button{
-display: inline-block;
-width: 100px;
-height: 40px;
-color: #ffffff;
-background: #009ce0;
-border: none;
-border-radius: 5px;
-}
-.buttons .start-button{
-margin-right: 20px;
-margin-top: -10px;
-}
-.buttons .video-button a{
-text-decoration: none;
-}
-.buttons .video-button .watch-text{
-display: flex;
-align-items: center;
-color: #000000;
+
+.about-image, .about-txt{
+flex: 1;
 padding: 50px;
-margin-top: -75px;
-margin-left: -20px;
-}
-/* .hero-images .hero-image-main img{
-display: inline-block;
-width: 550px;
-height: 550px;
-margin-left: 900px;
-margin-top: -350px;
-z-index: 2;
-}
-.hero-images .hero-image-second img{
-width: 1100px;
-height: 1000px;
-margin-left: 555px;
-margin-top: -799px;
-z-index: 1;
-} */
- .hero-images {
-    position: relative; 
-    width: 100%;
-    height: 1000px; 
+
 }
 
-.hero-images .hero-image-second img {
-    position: absolute; 
-    bottom: 550px;
-    left: 550px;
-    width: 1100px;
-    height: 1000px;
-    z-index: 1;
+
+
+/* services section start */
+.section-header{
+text-align: center;
 }
 
-.hero-images .hero-image-main img {
-    position: absolute; 
-    bottom: 850px;        
-    left: 950px;       
-    width: 550px;
-    height: 550px;
-    z-index: 2;
+#services-section h1::after
+{
+content: "";
+height: 4px;
+width: 50px;
+background-color: #009ce0;
+display: block;
+position: relative;
+left: 50%;
 }
 
+
+
+/* service items section */
+.services-items{
+display: flex;
+margin-top: 30px;
+justify-content: space-between;
+padding: 50px;
+
+}
