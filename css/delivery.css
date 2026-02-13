@@ -1,0 +1,53 @@
+.card-delivery-icon{
+background: #ae664a;
+width: 300px;
+height: 300px;
+border-radius: 1px 25%;
+position: relative;
+margin-bottom: 40px; 
+top: 40px;
+}
+.card-delivery-icon i {
+    align-items: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 100px;
+    color: #fff;
+}
+.about-delivery-card{
+display: flex;
+align-items: center;
+flex-direction: column;
+margin-top: 50px;
+}
+
+.about-delivery-content{
+display: flex;
+align-items: center;
+flex-direction: column;
+width: 400px;
+height: 200px;
+text-align: center;
+}
+.about-delivery-content p {
+margin: 0;
+padding: 10px;
+}
+.about-delivery-content-title span {
+    display: block;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 30%;
+    font-size: 30px;
+
+}
+.about-delivery-content-text p {
+    display: block;
+    position: relative;
+    top: 100%;
+    color: rgb(125, 124, 124);
+}
