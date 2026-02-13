@@ -61,8 +61,8 @@ margin: 20px;
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  padding: 0 100px;
-  margin: 0 100px;
+  padding: 0px 100px;
+  margin: 0px 100px;
 }
 .portfolio-item {
   position: relative;
@@ -72,6 +72,7 @@ margin: 20px;
   background-position: center;
   overflow: hidden;
   cursor: pointer;
+  margin-bottom: 30px;
 }
 .portfolio-item:nth-child(1) {
   background-image: url("https://bootstrapmade.com/content/demo/Scaffold/assets/img/portfolio/app-1.jpg");
@@ -140,3 +141,65 @@ margin: 20px;
   color: white;
   font-size: 18px;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* <---------------------------------------------------------------------------------------> */
+/* index2html css code */
+
+
+body{
+  color: antiquewhite;
+
+
+}
+#about-codeacademy-section{
+display: flex;
+flex-wrap: wrap;
+padding: 100px;
+margin: 100px;
+}
+
+
+.about-card img{
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+}
+
+.about-card{
+width: 50%;
+display: flex;
+box-sizing: border-box;
+margin-bottom: 50px;
+}
+
+.about-card .about-content{
+padding: 20px;
+}
+
+.about-content h2{
+  color: #1c1c1c;
+}
+.about-content p{
+  color: #4e4e4e;
+}
+.about-content b{
+  color: #353434;
+}
+
