@@ -42,5 +42,101 @@ display: flex;
 margin-top: 30px;
 justify-content: space-between;
 padding: 50px;
+}
 
+/* portfolio section start */
+.portfolio-categories ul{
+display: flex;
+justify-content: center;
+}
+.portfolio-categories ul li{
+list-style: none;
+margin: 20px;
+}
+
+
+/* portfolio-images */
+
+.portfolio-items {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 0 100px;
+  margin: 0 100px;
+}
+.portfolio-item {
+  position: relative;
+  width: 400px;
+  height: 300px;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  cursor: pointer;
+}
+.portfolio-item:nth-child(1) {
+  background-image: url("https://bootstrapmade.com/content/demo/Scaffold/assets/img/portfolio/app-1.jpg");
+}
+
+.portfolio-item:nth-child(2) {
+  background-image: url("https://bootstrapmade.com/content/demo/Scaffold/assets/img/portfolio/product-1.jpg");
+}
+.portfolio-item:nth-child(3) {
+  background-image: url("https://bootstrapmade.com/content/demo/Scaffold/assets/img/portfolio/branding-1.jpg");
+}
+.portfolio-item:nth-child(4) {
+  background-image: url("https://bootstrapmade.com/content/demo/Scaffold/assets/img/portfolio/books-1.jpg");
+}
+.portfolio-item:nth-child(5) {
+  background-image: url("https://bootstrapmade.com/content/demo/Scaffold/assets/img/portfolio/app-2.jpg");
+}
+.portfolio-item:nth-child(6) {
+  background-image: url("https://bootstrapmade.com/content/demo/Scaffold/assets/img/portfolio/branding-2.jpg");
+}
+.portfolio-item:nth-child(7) {
+  background-image: url("https://bootstrapmade.com/content/demo/Scaffold/assets/img/portfolio/app-3.jpg");
+}
+.portfolio-item:nth-child(8) {
+  background-image: url("https://bootstrapmade.com/content/demo/Scaffold/assets/img/portfolio/product-2.jpg");
+}
+.portfolio-item:nth-child(9) {
+  background-image: url("https://bootstrapmade.com/content/demo/Scaffold/assets/img/portfolio/product-3.jpg");
+}
+.portfolio-item:nth-child() {
+  background-image: url();
+}
+.portfolio-overlay-item {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  opacity: 0;
+  transition: 0.3s ease;
+}
+.portfolio-item:hover .portfolio-overlay-item {
+  opacity: 1;
+}
+.portfolio-overlay-item span {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #009ce0;
+  color: white;
+  padding: 4px 10px;
+  font-size: 14px;
+}
+.overlay-item-buttons {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 30px;
+}
+.portfolio-overlay-item p {
+  position: absolute;
+  bottom: 15px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  color: white;
+  font-size: 18px;
 }
